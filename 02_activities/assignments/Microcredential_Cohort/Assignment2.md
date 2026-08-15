@@ -57,6 +57,9 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 ```
 Your answer...
+
+One architecture would contain coulmns as customer_id, address, city, province, postal_code and country. if customer moves, we can simply update the address but will lost any previopus record (TYPE 1)
+Second architecture would be to include above coulomns witha ddition 3 columns, start_date, end_date as well as current_status. when the address changes, a new address can be added and the end date will be the start date of the new address and if current_status is 1 it will mean that address is valid, if 0 it means that is the old record. (Type 2) 
 ```
 
 ***
